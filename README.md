@@ -13,7 +13,7 @@
 
 ---
 
-> **Technical report:** [Read the Healthcare RAG Chatbot technical report (PDF)](Technical-Report.pdf) | [View the editable report](Technical-Report.html)
+> **Technical report:** [Read the Healthcare RAG Chatbot technical report (PDF)](Technical-Report.pdf)
 
 > **Educational prototype only.** This chatbot is not a doctor, does not diagnose or prescribe, and is not for emergencies. Generated answers can be incomplete or incorrect. Consult a qualified healthcare professional for medical advice.
 
@@ -74,7 +74,6 @@ Open `healtcare_rag.ipynb` in Jupyter and run its cells from top to bottom. Keep
 | `medical_encyclopedia.json` | Serialized chunk IDs, embedding vectors, and extracted text |
 | `my_list.pkl` | Serialized extracted text chunks |
 | `Technical-Report.pdf` | Technical architecture, security, and limitations report |
-| `Technical-Report.html` | Editable source for the technical report |
 | `requirements.txt` | Python package dependencies |
 
 ## Privacy and safety
