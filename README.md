@@ -11,7 +11,6 @@
   <img src="https://img.shields.io/badge/License-MIT-green?style=for-the-badge" alt="MIT License">
 </p>
 
----
 
 > **Technical report:** [Read the Healthcare RAG Chatbot technical report (PDF)](Technical-Report.pdf)
 
